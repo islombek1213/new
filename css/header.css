@@ -1,0 +1,106 @@
+.header-wrapper {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.bg-img {
+    background-image: url('../img/image\ 1\ \(6\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header-btn {
+    box-shadow: 0px 5px 30px 5px white;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 21px;
+    border-radius: 10px;
+    padding: 9px 0;
+    width: 243px;
+    background: #009FF5B5;
+    border: none;
+    color: #fff;
+}
+
+.header-item {
+    color: white;
+    text-shadow: 5px 5px 4px rgb(19, 18, 18);
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.header-best {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: black;
+    text-shadow: 5px 5px 5px blue;
+    background-color: yellow;
+
+    margin: 0 auto;
+    width: 604px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 177px;
+    margin-bottom: 132px;
+    padding: 30px 0;
+    border-radius: 40px;
+    border: 11px solid saddlebrown;
+}
+.header-boladiv{
+    width: 360px;
+    height: 420px;
+    background-color: #1F1F1F;
+    box-shadow: 4px 4px 4px 4px #FFFFFF;
+}
+.img-header20{
+    width: 360px;
+    height: 353px;
+}
+.header-otadiv{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 124px;
+}
+.header-h22{
+    color: #000000;
+    text-shadow: 4px 4px 4px #FFC200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    width: 360px;
+    height: 67px;
+}
+.select{
+    color: white;
+    text-shadow: 4px 4px 4px #000000;
+}

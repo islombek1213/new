@@ -1,0 +1,13 @@
+.footerbg{
+    background-color: #FFC611;
+}
+.footerboladiv{
+    display: flex;
+    gap: 40px;
+}
+.ottta{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
